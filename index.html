@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Offsets</title>
+<style>
+  :root { --bg:#0e0f13; --card:#171922; --line:#272a36; --text:#e6e7ec; --dim:#8b8fa3; --acc:#8b7cf6; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.5 "Segoe UI",system-ui,sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:32px 20px; }
+  h1 { margin:0 0 4px; font-size:22px; }
+  .dim { color:var(--dim); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; margin-top:16px; }
+  a { color:var(--acc); text-decoration:none; }
+  .files a { display:inline-block; border:1px solid var(--line); border-radius:6px; padding:6px 12px; margin:4px 6px 0 0; }
+  input { width:100%; background:var(--bg); border:1px solid var(--line); border-radius:6px; color:var(--text); padding:8px 10px; }
+  table { width:100%; border-collapse:collapse; margin-top:10px; }
+  td { border-top:1px solid var(--line); padding:5px 4px; }
+  td:last-child { text-align:right; font-family:Consolas,monospace; }
+  #list { max-height:420px; overflow:auto; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Offsets</h1>
+  <div id="info" class="dim">Cargando...</div>
+  <div class="card files">
+    <div>Descargas</div>
+    <a href="offsets.json">offsets.json</a>
+    <a href="Offsets.hpp">Offsets.hpp</a>
+    <a href="FFlags.json">FFlags.json</a>
+    <a href="FFlags.hpp">FFlags.hpp</a>
+  </div>
+  <div class="card">
+    <input id="q" placeholder="Buscar offset, por ejemplo Humanoid.Health">
+    <div id="list"><table id="tab"></table></div>
+  </div>
+  <div class="card"><div>Versiones anteriores</div><div id="old" class="dim">-</div></div>
+  <p class="dim">Generados con RbxDumperV2 (GPLv3).</p>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const get = url => fetch(url, { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+let rows = [];
+
+function draw() {
+  const q = $("q").value.trim().toLowerCase();
+  const tab = $("tab");
+  tab.textContent = "";
+  for (const [name, value] of rows) {
+    if (q && !name.toLowerCase().includes(q)) continue;
+    const tr = tab.insertRow();
+    tr.insertCell().textContent = name;
+    tr.insertCell().textContent = "0x" + Number(value).toString(16).toUpperCase();
+  }
+}
+
+get("offsets.json").then(data => {
+  $("info").textContent = data["Roblox Version"] + "  |  " + data["Total Offsets"] + " offsets  |  " + data["Dumped At"];
+  for (const [group, list] of Object.entries(data.Offsets))
+    for (const [name, value] of Object.entries(list)) rows.push([group + "." + name, value]);
+  draw();
+}).catch(() => { $("info").textContent = "Todavia no hay offsets publicados."; });
+
+get("versions.json").then(list => {
+  const box = $("old");
+  box.textContent = "";
+  for (const v of list) {
+    const a = document.createElement("a");
+    a.href = encodeURIComponent(v.version) + "/offsets.json";
+    a.textContent = v.version;
+    const line = document.createElement("div");
+    line.append(a, "  " + v.date);
+    box.append(line);
+  }
+}).catch(() => {});
+
+$("q").addEventListener("input", draw);
+</script>
+</body>
+</html>
