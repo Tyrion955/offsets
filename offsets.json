@@ -3,7 +3,7 @@
     "Roblox Version": "version-dd5930ab197f4590",
     "Dumper Version": "2.2.5",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "19:13 17/12/2026",
+    "Dumped At": "20:32 17/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
     "Total Offsets": 390,
@@ -78,16 +78,16 @@
             "JobId": 264,
             "Workspace": 360,
             "ScriptContext": 1104,
-            "PlaceVersion": 412,
+            "PlaceVersion": 61,
             "ServerIP": 1488,
             "ToRenderView1": 480,
             "ToRenderView2": 8,
             "ToRenderView3": 40,
-            "PrimitiveCount": 3031
+            "PrimitiveCount": 0
         },
         "RunService": {
-            "HeartbeatTask": 30112,
-            "HeartbeatFPS": 180
+            "HeartbeatTask": 37688,
+            "HeartbeatFPS": 178
         },
         "RenderJob": {
             "RenderView": 480,
@@ -319,7 +319,7 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 28953,
+            "Flags": 24787,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236
@@ -365,7 +365,7 @@
             "ScreenGui_Enabled": 0,
             "Position": 680,
             "Size": 712,
-            "Visible": 1805,
+            "Visible": 1785,
             "Image": 1648,
             "Text": 2616,
             "RichText": 2000,
@@ -499,8 +499,8 @@
             "Animator": 248,
             "Speed": 188,
             "TimePosition": 192,
-            "Looped": 85,
-            "IsPlaying": 2648
+            "Looped": 0,
+            "IsPlaying": 0
         },
         "Animator": {
             "ActiveAnimations": 2368
