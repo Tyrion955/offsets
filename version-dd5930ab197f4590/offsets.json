@@ -3,7 +3,7 @@
     "Roblox Version": "version-dd5930ab197f4590",
     "Dumper Version": "2.2.5",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "20:39 17/12/2026",
+    "Dumped At": "23:55 17/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
     "Total Offsets": 390,
@@ -83,7 +83,7 @@
             "ToRenderView1": 480,
             "ToRenderView2": 8,
             "ToRenderView3": 40,
-            "PrimitiveCount": 735
+            "PrimitiveCount": 0
         },
         "RunService": {
             "HeartbeatTask": 968,
@@ -272,7 +272,7 @@
             "TurnSpeed": 536
         },
         "StatsItem": {
-            "Value": 0
+            "Value": 152
         },
         "Tool": {
             "Tooltip": 1120,
@@ -300,8 +300,8 @@
             "FieldOfView": 296,
             "ImagePlaneDepth": 724,
             "CameraType": 288,
-            "Viewport": 0,
-            "ViewportSize": 0
+            "Viewport": 644,
+            "ViewportSize": 708
         },
         "BasePart": {
             "Primitive": 376,
@@ -319,7 +319,7 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 9985,
+            "Flags": 86505,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236
@@ -365,7 +365,7 @@
             "ScreenGui_Enabled": 0,
             "Position": 680,
             "Size": 712,
-            "Visible": 1840,
+            "Visible": 0,
             "Image": 1648,
             "Text": 2616,
             "RichText": 2000,
@@ -378,8 +378,8 @@
             "Rotation": 208
         },
         "GuiBase2D": {
-            "AbsoluteSize": 0,
-            "AbsolutePosition": 0,
+            "AbsoluteSize": 252,
+            "AbsolutePosition": 244,
             "AbsoluteRotation": 208
         },
         "UserInputService": {
@@ -421,7 +421,7 @@
             "SkyboxRt": 416,
             "SkyboxUp": 464,
             "SunAngularSize": 548,
-            "MoonAngularSize": 556,
+            "MoonAngularSize": 0,
             "SunTextureId": 512,
             "MoonTextureId": 176,
             "SkyboxOrientation": 544,
@@ -499,8 +499,8 @@
             "Animator": 248,
             "Speed": 188,
             "TimePosition": 192,
-            "Looped": 0,
-            "IsPlaying": 0
+            "Looped": 3352,
+            "IsPlaying": 3352
         },
         "Animator": {
             "ActiveAnimations": 2368
@@ -531,10 +531,10 @@
         "LRUNode": {
             "Next": 0,
             "AssetID": 16,
-            "CachedItem": 56
+            "CachedItem": 64
         },
         "CachedItem": {
-            "FileMeshData": 40
+            "FileMeshData": 64
         },
         "FileMeshData": {
             "AABBMin": 384,
