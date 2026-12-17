@@ -3,7 +3,7 @@
     "Roblox Version": "version-dd5930ab197f4590",
     "Dumper Version": "2.2.5",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "20:32 17/12/2026",
+    "Dumped At": "20:39 17/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
     "Total Offsets": 390,
@@ -83,11 +83,11 @@
             "ToRenderView1": 480,
             "ToRenderView2": 8,
             "ToRenderView3": 40,
-            "PrimitiveCount": 0
+            "PrimitiveCount": 735
         },
         "RunService": {
-            "HeartbeatTask": 37688,
-            "HeartbeatFPS": 178
+            "HeartbeatTask": 968,
+            "HeartbeatFPS": 244
         },
         "RenderJob": {
             "RenderView": 480,
@@ -213,7 +213,7 @@
             "Team": 784,
             "TeamColor": 1004,
             "LocaleId": 256,
-            "AccountAge": 180,
+            "AccountAge": 916,
             "MinZoomDistance": 932,
             "MaxZoomDistance": 928,
             "CameraMode": 936,
@@ -272,7 +272,7 @@
             "TurnSpeed": 536
         },
         "StatsItem": {
-            "Value": 152
+            "Value": 0
         },
         "Tool": {
             "Tooltip": 1120,
@@ -300,8 +300,8 @@
             "FieldOfView": 296,
             "ImagePlaneDepth": 724,
             "CameraType": 288,
-            "Viewport": 644,
-            "ViewportSize": 708
+            "Viewport": 0,
+            "ViewportSize": 0
         },
         "BasePart": {
             "Primitive": 376,
@@ -319,7 +319,7 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 24787,
+            "Flags": 9985,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236
@@ -365,7 +365,7 @@
             "ScreenGui_Enabled": 0,
             "Position": 680,
             "Size": 712,
-            "Visible": 1785,
+            "Visible": 1840,
             "Image": 1648,
             "Text": 2616,
             "RichText": 2000,
@@ -378,8 +378,8 @@
             "Rotation": 208
         },
         "GuiBase2D": {
-            "AbsoluteSize": 252,
-            "AbsolutePosition": 244,
+            "AbsoluteSize": 0,
+            "AbsolutePosition": 0,
             "AbsoluteRotation": 208
         },
         "UserInputService": {
@@ -531,10 +531,10 @@
         "LRUNode": {
             "Next": 0,
             "AssetID": 16,
-            "CachedItem": 64
+            "CachedItem": 56
         },
         "CachedItem": {
-            "FileMeshData": 64
+            "FileMeshData": 40
         },
         "FileMeshData": {
             "AABBMin": 384,
