@@ -7,7 +7,7 @@
 /*  Source code     : https://git.imtheo.lol/theo/RbxDumperV2   
 /*  Roblox Version  : version-dd5930ab197f4590
 /*  Dumper Version  : 2.2.5
-/*  Dumped At       : 20:39 17/12/2026 (GMT)
+/*  Dumped At       : 23:55 17/12/2026 (GMT)
 /*  Total Offsets   : 390
 /* -------------------------------------------------------------
 /*  Join the discord!                                           
@@ -28,8 +28,8 @@ namespace Offsets {
     namespace AnimationTrack {
          inline constexpr uintptr_t Animation = 0xa0;
          inline constexpr uintptr_t Animator = 0xf8;
-         inline constexpr uintptr_t IsPlaying = 0x0;
-         inline constexpr uintptr_t Looped = 0x0;
+         inline constexpr uintptr_t IsPlaying = 0xd18;
+         inline constexpr uintptr_t Looped = 0xd18;
          inline constexpr uintptr_t Speed = 0xbc;
          inline constexpr uintptr_t TimePosition = 0xc0;
     }
@@ -96,7 +96,7 @@ namespace Offsets {
     }
 
     namespace CachedItem {
-         inline constexpr uintptr_t FileMeshData = 0x28;
+         inline constexpr uintptr_t FileMeshData = 0x40;
     }
 
     namespace Camera {
@@ -106,8 +106,8 @@ namespace Offsets {
          inline constexpr uintptr_t ImagePlaneDepth = 0x2d4;
          inline constexpr uintptr_t Position = 0x0;
          inline constexpr uintptr_t Rotation = 0xc0;
-         inline constexpr uintptr_t Viewport = 0x0;
-         inline constexpr uintptr_t ViewportSize = 0x0;
+         inline constexpr uintptr_t Viewport = 0x284;
+         inline constexpr uintptr_t ViewportSize = 0x2c4;
     }
 
     namespace CharacterMesh {
@@ -146,7 +146,7 @@ namespace Offsets {
          inline constexpr uintptr_t JobId = 0x108;
          inline constexpr uintptr_t PlaceId = 0x1a8;
          inline constexpr uintptr_t PlaceVersion = 0x3d;
-         inline constexpr uintptr_t PrimitiveCount = 0x2df;
+         inline constexpr uintptr_t PrimitiveCount = 0x0;
          inline constexpr uintptr_t ScriptContext = 0x450;
          inline constexpr uintptr_t ServerIP = 0x5d0;
          inline constexpr uintptr_t ToRenderView1 = 0x1e0;
@@ -192,9 +192,9 @@ namespace Offsets {
     }
 
     namespace GuiBase2D {
-         inline constexpr uintptr_t AbsolutePosition = 0x0;
+         inline constexpr uintptr_t AbsolutePosition = 0xf4;
          inline constexpr uintptr_t AbsoluteRotation = 0xd0;
-         inline constexpr uintptr_t AbsoluteSize = 0x0;
+         inline constexpr uintptr_t AbsoluteSize = 0xfc;
     }
 
     namespace GuiObject {
@@ -210,7 +210,7 @@ namespace Offsets {
          inline constexpr uintptr_t Size = 0x2c8;
          inline constexpr uintptr_t Text = 0xa38;
          inline constexpr uintptr_t TextColor3 = 0xae8;
-         inline constexpr uintptr_t Visible = 0x730;
+         inline constexpr uintptr_t Visible = 0x0;
          inline constexpr uintptr_t ZIndex = 0x33c;
     }
 
@@ -281,7 +281,7 @@ namespace Offsets {
 
     namespace LRUNode {
          inline constexpr uintptr_t AssetID = 0x10;
-         inline constexpr uintptr_t CachedItem = 0x38;
+         inline constexpr uintptr_t CachedItem = 0x40;
          inline constexpr uintptr_t Next = 0x0;
     }
 
@@ -423,7 +423,7 @@ namespace Offsets {
     namespace Primitive {
          inline constexpr uintptr_t AssemblyAngularVelocity = 0xec;
          inline constexpr uintptr_t AssemblyLinearVelocity = 0xe0;
-         inline constexpr uintptr_t Flags = 0x2701;
+         inline constexpr uintptr_t Flags = 0x151e9;
          inline constexpr uintptr_t Material = 0x256;
          inline constexpr uintptr_t Owner = 0x220;
          inline constexpr uintptr_t Position = 0xd4;
@@ -483,7 +483,7 @@ namespace Offsets {
     }
 
     namespace Sky {
-         inline constexpr uintptr_t MoonAngularSize = 0x22c;
+         inline constexpr uintptr_t MoonAngularSize = 0x0;
          inline constexpr uintptr_t MoonTextureId = 0xb0;
          inline constexpr uintptr_t SkyboxBk = 0xe0;
          inline constexpr uintptr_t SkyboxDn = 0x110;
@@ -522,7 +522,7 @@ namespace Offsets {
     }
 
     namespace StatsItem {
-         inline constexpr uintptr_t Value = 0x0;
+         inline constexpr uintptr_t Value = 0x98;
     }
 
     namespace SunRaysEffect {
